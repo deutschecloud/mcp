@@ -3,7 +3,7 @@
   "name": "de.deutschecloud/cloud",
   "title": "Deutsche Cloud",
   "description": "Run, deploy and inspect your Deutsche Cloud resources (Germany) from an AI assistant, with OAuth sign-in.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://console.platform.deutschecloud.app/docs/mcp",
   "remotes": [
     {

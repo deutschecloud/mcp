@@ -2,7 +2,7 @@
 
 <img src="logo.svg" alt="Deutsche Cloud" width="96" height="96">
 
-Deutsche Cloud is a cloud platform operated in Germany. Its MCP server lets an AI assistant
+[Deutsche Cloud](https://www.deutschecloud.de/) is a cloud platform operated in Germany. Its MCP server lets an AI assistant
 (Claude, ChatGPT, Cursor, VS Code, or any MCP client) work in your Deutsche Cloud organization:
 list what runs and what it costs, start an app from a template, deploy, read logs, and create
 databases, buckets, DNS records and more. This repository is the public listing of that server; the
@@ -39,6 +39,8 @@ title and says whether it reads, writes or can destroy. Every call is written to
 organization's audit log under the agent session.
 
 ## Documentation
+
+Website: <https://www.deutschecloud.de/>
 
 How to connect each client, what the assistant may do and how you approve changes:
 <https://console.platform.deutschecloud.app/docs/mcp>
